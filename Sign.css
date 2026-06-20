@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat&family=DynaPuff&family=Montserrat:wght@500&display=swap');
+
+body{
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.title{
+    position: relative;
+    color: black;
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+    font-weight: 700;
+}
+
+.p1 {
+    position: relative;
+    color: black;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    font-size:large;
+}
+
+form {
+    background-color: #b2b2b2;
+    margin-top: 50px;
+    padding-bottom: 30px;
+  }
+  
+  input[type=text], input[type=password], input[type=email] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+  
+  /* Set a style for all buttons */
+  button {
+    background-color: #ff98ca;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+  }
+  
+  /* Add padding to containers */
+  .container {
+    padding: 16px;
+  }
+  
+  /* The "Forgot password" text */
+  span.psw {
+    float: right;
+    padding-top: 8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+  span.psw1 {
+    float: left;
+    padding-top: 8px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+
+.sign-form .btn{
+  display: inline-block;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: black;
+  background-color: #ff98ca;
+}
+
